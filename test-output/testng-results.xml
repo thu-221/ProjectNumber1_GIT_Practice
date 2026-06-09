@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-23T15:01:39 IST" name="Default suite" finished-at="2026-05-23T15:02:30 IST" duration-ms="50503">
+    <groups>
+    </groups>
+    <test started-at="2026-05-23T15:01:39 IST" name="Default test" finished-at="2026-05-23T15:02:30 IST" duration-ms="50503">
+      <class name="tests.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@75d4a5c2]" started-at="2026-05-23T15:01:40 IST" name="setup" finished-at="2026-05-23T15:01:48 IST" duration-ms="8759" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="invalidcredentials()[pri:1, instance:tests.LoginTest@75d4a5c2]" started-at="2026-05-23T15:01:48 IST" name="invalidcredentials" finished-at="2026-05-23T15:01:49 IST" duration-ms="734" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidcredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@75d4a5c2]" started-at="2026-05-23T15:01:49 IST" name="tearDown" finished-at="2026-05-23T15:01:50 IST" duration-ms="837" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@75d4a5c2]" started-at="2026-05-23T15:01:50 IST" name="setup" finished-at="2026-05-23T15:01:57 IST" duration-ms="6663" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="emptycredentials()[pri:2, instance:tests.LoginTest@75d4a5c2]" started-at="2026-05-23T15:01:57 IST" name="emptycredentials" finished-at="2026-05-23T15:01:57 IST" duration-ms="451" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptycredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@75d4a5c2]" started-at="2026-05-23T15:01:57 IST" name="tearDown" finished-at="2026-05-23T15:01:58 IST" duration-ms="781" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@75d4a5c2]" started-at="2026-05-23T15:01:58 IST" name="setup" finished-at="2026-05-23T15:02:05 IST" duration-ms="7549" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validuserEmptypass()[pri:3, instance:tests.LoginTest@75d4a5c2]" started-at="2026-05-23T15:02:05 IST" name="validuserEmptypass" finished-at="2026-05-23T15:02:06 IST" duration-ms="522" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validuserEmptypass -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@75d4a5c2]" started-at="2026-05-23T15:02:06 IST" name="tearDown" finished-at="2026-05-23T15:02:07 IST" duration-ms="783" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@75d4a5c2]" started-at="2026-05-23T15:02:07 IST" name="setup" finished-at="2026-05-23T15:02:14 IST" duration-ms="7252" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validcredentials()[pri:4, instance:tests.LoginTest@75d4a5c2]" started-at="2026-05-23T15:02:14 IST" name="validcredentials" finished-at="2026-05-23T15:02:14 IST" duration-ms="384" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validcredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@75d4a5c2]" started-at="2026-05-23T15:02:14 IST" name="tearDown" finished-at="2026-05-23T15:02:15 IST" duration-ms="819" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@75d4a5c2]" started-at="2026-05-23T15:02:15 IST" name="setup" finished-at="2026-05-23T15:02:22 IST" duration-ms="6741" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validusernameInvalidPassword()[pri:5, instance:tests.LoginTest@75d4a5c2]" started-at="2026-05-23T15:02:22 IST" name="validusernameInvalidPassword" finished-at="2026-05-23T15:02:22 IST" duration-ms="396" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validusernameInvalidPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@75d4a5c2]" started-at="2026-05-23T15:02:22 IST" name="tearDown" finished-at="2026-05-23T15:02:23 IST" duration-ms="753" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@75d4a5c2]" started-at="2026-05-23T15:02:23 IST" name="setup" finished-at="2026-05-23T15:02:29 IST" duration-ms="5775" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validusernameEmptyPassword()[pri:6, instance:tests.LoginTest@75d4a5c2]" started-at="2026-05-23T15:02:29 IST" name="validusernameEmptyPassword" finished-at="2026-05-23T15:02:29 IST" duration-ms="401" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validusernameEmptyPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@75d4a5c2]" started-at="2026-05-23T15:02:29 IST" name="tearDown" finished-at="2026-05-23T15:02:30 IST" duration-ms="809" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.LoginTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
