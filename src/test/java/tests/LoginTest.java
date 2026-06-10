@@ -9,7 +9,7 @@ import pages.Loginpage;
 public class LoginTest extends BaseTest {
 	
 	@Test(priority=1)
-	public void invalidcredentials()
+	public void invalidcredentials() throws InterruptedException
 	{
 		Loginpage  login = new Loginpage(driver, wait);
 		login.EnterUserPassSign("invaliduser", "invalidpass");
@@ -17,7 +17,7 @@ public class LoginTest extends BaseTest {
 		Assert.assertEquals(driver.getCurrentUrl(),"https://sauce-demo.myshopify.com/account/login", "Error: user should not be logg with invalid credentials");
 	}
 	@Test(priority=2)
-	public void emptycredentials()
+	public void emptycredentials() throws InterruptedException
 	{
 		Loginpage login1 = new Loginpage(driver, wait);
 		login1.EnterUserPassSign("", "");
@@ -26,7 +26,7 @@ public class LoginTest extends BaseTest {
 	
 	
 	@Test(priority=3)
-	public void validuserEmptypass()
+	public void validuserEmptypass() throws InterruptedException
 	{
 		Loginpage login2 = new Loginpage(driver,wait);
 				login2.EnterUserPassSign("invaliduser", "");
@@ -35,7 +35,7 @@ public class LoginTest extends BaseTest {
 	}
 	
 	@Test(priority=4)
-	public void validcredentials()
+	public void validcredentials() throws InterruptedException
 	{
 		Loginpage login3 = new Loginpage(driver, wait);
 		login3.EnterUserPassSign("Validusername", "Validpassword");
@@ -43,7 +43,7 @@ public class LoginTest extends BaseTest {
 	}
 	
 	@Test(priority=5)
-	public void validusernameInvalidPassword()
+	public void validusernameInvalidPassword() throws InterruptedException
 	{
 		Loginpage login4 = new Loginpage(driver, wait);
 		login4.EnterUserPassSign("Validusername", "Inalidpassword");
@@ -51,7 +51,7 @@ public class LoginTest extends BaseTest {
 	}
 	
 	@Test(priority=6)
-	public void validusernameEmptyPassword()
+	public void validusernameEmptyPassword() throws InterruptedException
 	{
 		Loginpage login4 = new Loginpage(driver, wait);
 		login4.EnterUserPassSign("Validusername", " ");

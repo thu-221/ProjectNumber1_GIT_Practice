@@ -22,14 +22,17 @@ public class Loginpage {
 	By password = By.id("customer_password");
 	By signbutton = By.xpath("//*[@id=\"customer_login\"]/div[5]/input");
 	
-	public void EnterUserPassSign(String user,String pass)
+	public void EnterUserPassSign(String user,String pass) throws InterruptedException 
 	{
 		WebElement userfield = wait.until(ExpectedConditions.visibilityOfElementLocated(username));
 		userfield.sendKeys(user);
 		WebElement passfield = wait.until(ExpectedConditions.visibilityOfElementLocated(password));
 		passfield.sendKeys(pass);
+		Thread.sleep(3000);
 		WebElement signButton = wait.until(ExpectedConditions.elementToBeClickable(signbutton));
-		signButton.click();	
+		signButton.click();
+		
+		
 	}
 	
 	
